@@ -1,104 +1,25 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>台灣天氣觀測站</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f8ff;
-            color: #333;
-            margin: 0;
-            padding: 20px;
-        }
-        h1 {
-            text-align: center;
-            color: #007bff;
-        }
-        .weather-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .current-weather {
-            background-color: #fff;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            text-align: center;
-            margin-bottom: 20px;
-        }
-        .forecast {
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
-        }
-        .forecast-day {
-            background-color: #fff;
-            padding: 10px;
-            border-radius: 5px;
-            margin: 5px;
-            text-align: center;
-            flex: 1 1 calc(20% - 10px);
-            min-width: 150px;
-        }
-        @media (max-width: 600px) {
-            .forecast-day {
-                flex: 1 1 calc(50% - 10px);
-            }
-        }
-        @media (max-width: 400px) {
-            .forecast-day {
-                flex: 1 1 100%;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
+    <title>Weather App</title>
 </head>
 <body>
-    <h1>台灣天氣觀測站</h1>
-    <div class="weather-container">
-        <div class="current-weather">
-            <h2>當前天氣</h2>
-            <i class="fas fa-sun fa-3x"></i>
-            <p>溫度: 25°C</p>
-            <p>濕度: 65%</p>
-            <p>天氣狀況: 晴朗</p>
-        </div>
-        <h2>5天預報</h2>
-        <div class="forecast">
-            <div class="forecast-day">
-                <h3>星期一</h3>
-                <i class="fas fa-sun"></i>
-                <p>高: 26°C</p>
-                <p>低: 20°C</p>
-            </div>
-            <div class="forecast-day">
-                <h3>星期二</h3>
-                <i class="fas fa-cloud-sun"></i>
-                <p>高: 25°C</p>
-                <p>低: 19°C</p>
-            </div>
-            <div class="forecast-day">
-                <h3>星期三</h3>
-                <i class="fas fa-cloud-rain"></i>
-                <p>高: 24°C</p>
-                <p>低: 18°C</p>
-            </div>
-            <div class="forecast-day">
-                <h3>星期四</h3>
-                <i class="fas fa-cloud-showers-heavy"></i>
-                <p>高: 23°C</p>
-                <p>低: 17°C</p>
-            </div>
-            <div class="forecast-day">
-                <h3>星期五</h3>
-                <i class="fas fa-snowflake"></i>
-                <p>高: 22°C</p>
-                <p>低: 16°C</p>
-            </div>
-        </div>
+    <div class="city-selector">
+        <button id="city1">City 1</button>
+        <button id="city2">City 2</button>
+        <button id="city3">City 3</button>
     </div>
+    <div id="current-weather" class="current-weather-container">
+        <h2>Current Weather</h2>
+        <p id="weather-info"></p>
+    </div>
+    <div id="forecast" class="forecast-container">
+        <h2>Forecast</h2>
+        <div id="forecast-info"></div>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>
